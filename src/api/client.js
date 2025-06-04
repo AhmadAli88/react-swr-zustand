@@ -1,7 +1,7 @@
 import axios from 'axios';
 import useAuthStore from '@/store/authStore';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://api.zealdrivensolutions.ai/api';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'YOUR_API_URL';
 
 // Create axios instance
 const apiClient = axios.create({
